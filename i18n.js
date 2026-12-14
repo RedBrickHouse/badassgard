@@ -3,7 +3,8 @@
   var LANGS = ["en", "zh", "ko"];
   var T = {
  "en": {
-  "docTitle": "BADASSGARD",
+  searchTitle: "BADASSGARD | Viking Roguelite Shooter",
+  searchDescription: "Wield a shotgun in a third-person roguelite shooter set in Norse mythology. Combine divine blessings and Oparts to forge a new build for every run.",
   "aMenu": "Menu",
   "aClose": "Close",
   "aPrev": "Previous",
@@ -65,7 +66,8 @@
   "k60": "Third-person roguelite action shooter"
  },
  "zh": {
-  "docTitle": "BADASSGARD",
+  searchTitle: "BADASSGARD | 维京题材 Roguelite 射击游戏",
+  searchDescription: "在北欧神话世界中，化身手持霰弹枪的维京战士，体验第三人称 Roguelite 动作射击。组合诸神祝福与遗物 Oparts，每一局都打造不同的火力与战斗风格。",
   "aMenu": "菜单",
   "aClose": "关闭",
   "aPrev": "上一张",
@@ -127,6 +129,8 @@
   "k60": "第三人称 Roguelite 动作射击"
  },
  "ko": {
+  searchTitle: "배드애스가르드 BADASSGARD | 바이킹 로그라이트 슈터",
+  searchDescription: "배드애스가르드는 북유럽 신화 속 바이킹이 샷건으로 싸우는 3인칭 로그라이트 액션 슈터입니다. 신들의 축복과 유물 오파츠를 조합해 매번 새로운 화력과 전투 스타일을 완성하세요.",
   "k1": "게임 흐름",
   "k2": "신들의 전당",
   "k3": "보물창고",
@@ -182,7 +186,6 @@
   "k58": "개발",
   "k59": "장르",
   "k60": "3인칭 로그라이트 액션 슈터",
-  "docTitle": "BADASSGARD | 배드애스가르드",
   "aMenu": "메뉴",
   "aClose": "닫기",
   "aPrev": "이전",
@@ -192,7 +195,18 @@
   function apply(lang) {
     var t = T[lang]; if (!t) return;
     document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
-    document.title = t.docTitle;
+    document.title = t.searchTitle;
+    var searchMeta = {
+      description: t.searchDescription,
+      "og:title": t.searchTitle,
+      "og:description": t.searchDescription,
+      "og:locale": {en:"en_US",ko:"ko_KR",zh:"zh_CN",ja:"ja_JP"}[lang]
+    };
+    Object.keys(searchMeta).forEach(function (key) {
+      var attribute = key === "description" ? "name" : "property";
+      var tag = document.querySelector('meta[' + attribute + '="' + key + '"]');
+      if (tag) tag.content = searchMeta[key];
+    });
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n"); if (t[k] !== undefined) el.innerHTML = t[k];
     });
