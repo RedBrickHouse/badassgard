@@ -295,3 +295,10 @@ p{margin:0 0 14px}
 .lang-btn.active{background:var(--gold);color:#1b1408}
 html:lang(zh-Hans){--ko:"Noto Sans SC","Black Han Sans",sans-serif;--sans:"Noto Sans SC","Noto Sans KR",sans-serif}
 html:lang(zh-Hans) .sec-head h2,html:lang(zh-Hans) .wp h3,html:lang(zh-Hans) .gate-in h2{font-weight:900}
+
+/* Japanese typography */
+html:lang(ja){--ko:"Noto Sans JP",sans-serif;--sans:"Noto Sans JP",sans-serif;line-break:strict}
+html:lang(ja) .sec-head h2,html:lang(ja) .wp h3,html:lang(ja) .gate-in h2{font-weight:900}
+html:lang(ja) .btn{white-space:normal;text-align:center;justify-content:center}
+@media(min-width:961px){html:lang(ja) .menu{gap:14px}}
+.lang-btn[data-lang="ja"]{font-family:"Noto Sans JP",sans-serif;letter-spacing:0}

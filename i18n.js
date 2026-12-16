@@ -1,8 +1,36 @@
-/* BADASSGARD i18n: en (default) / zh / ko */
+/* BADASSGARD i18n: en (default) / zh / ko / ja */
 (function () {
-  var LANGS = ["en", "zh", "ko"];
+  var LANGS = ["en", "zh", "ko", "ja"];
   var T = {
  "en": {
+  "galleryCaptions": [
+    "Strike in the dark",
+    "Bifrost’s table",
+    "Ghost wolf",
+    "Explosion over lava",
+    "Altar of blessings",
+    "Enemies and explosions",
+    "Treasure chest found",
+    "Battlefield under a rain of beams",
+    "Battle in the violet forest"
+  ],
+  "aLanguage": "Language",
+  "presenter": "THECOVE PRESENTS",
+  "routeLanding": "LANDING",
+  "routeLoot": "LOOT",
+  "routeFire": "FIRE",
+  "routeFall": "FALL",
+  "routeAgain": "RAID AGAIN",
+  "altWarband": "샷건과 도끼를 든 바이킹 네 명",
+  "altAltar": "축복의 제단에서 오딘의 축복을 고르는 화면",
+  "altChest": "던전에서 보물 상자를 발견한 장면",
+  "altExplosion": "용암 위 전장의 대폭발",
+  "altOparts": "세 가지 오파츠 중 하나를 고르는 화면",
+  "altEnemies": "적 무리 속 폭발",
+  "legal": "&copy; THECOVE. Published by RED BRICK HOUSE. All rights reserved.",
+  "ogImageAlt": "BADASSGARD official artwork",
+  "aGallery": "Gallery",
+  "aTrailer": "Official trailer",
   searchTitle: "BADASSGARD | Viking Roguelite Shooter",
   searchDescription: "Wield a shotgun in a third-person roguelite shooter set in Norse mythology. Combine divine blessings and Oparts to forge a new build for every run.",
   "aMenu": "Menu",
@@ -66,6 +94,34 @@
   "k60": "Third-person roguelite action shooter"
  },
  "zh": {
+  "galleryCaptions": [
+    "暗中一击",
+    "彩虹桥之桌",
+    "幽灵狼",
+    "熔岩上的爆炸",
+    "祝福祭坛",
+    "敌群与爆炸",
+    "发现宝箱",
+    "光束倾泻的战场",
+    "紫色森林中的战斗"
+  ],
+  "aLanguage": "Language",
+  "presenter": "THECOVE PRESENTS",
+  "routeLanding": "LANDING",
+  "routeLoot": "LOOT",
+  "routeFire": "FIRE",
+  "routeFall": "FALL",
+  "routeAgain": "RAID AGAIN",
+  "altWarband": "샷건과 도끼를 든 바이킹 네 명",
+  "altAltar": "축복의 제단에서 오딘의 축복을 고르는 화면",
+  "altChest": "던전에서 보물 상자를 발견한 장면",
+  "altExplosion": "용암 위 전장의 대폭발",
+  "altOparts": "세 가지 오파츠 중 하나를 고르는 화면",
+  "altEnemies": "적 무리 속 폭발",
+  "legal": "&copy; THECOVE. Published by RED BRICK HOUSE. All rights reserved.",
+  "ogImageAlt": "BADASSGARD official artwork",
+  "aGallery": "Gallery",
+  "aTrailer": "Official trailer",
   searchTitle: "BADASSGARD | 维京题材 Roguelite 射击游戏",
   searchDescription: "在北欧神话世界中，化身手持霰弹枪的维京战士，体验第三人称 Roguelite 动作射击。组合诸神祝福与遗物 Oparts，每一局都打造不同的火力与战斗风格。",
   "aMenu": "菜单",
@@ -129,6 +185,34 @@
   "k60": "第三人称 Roguelite 动作射击"
  },
  "ko": {
+  "galleryCaptions": [
+    "어둠 속의 일격",
+    "비프로스트의 식탁",
+    "유령 늑대",
+    "용암 위의 폭발",
+    "축복의 제단",
+    "적 무리와 폭발",
+    "보물 상자 발견",
+    "광선이 쏟아지는 전장",
+    "보랏빛 숲의 전투"
+  ],
+  "aLanguage": "Language",
+  "presenter": "THECOVE PRESENTS",
+  "routeLanding": "LANDING",
+  "routeLoot": "LOOT",
+  "routeFire": "FIRE",
+  "routeFall": "FALL",
+  "routeAgain": "RAID AGAIN",
+  "altWarband": "샷건과 도끼를 든 바이킹 네 명",
+  "altAltar": "축복의 제단에서 오딘의 축복을 고르는 화면",
+  "altChest": "던전에서 보물 상자를 발견한 장면",
+  "altExplosion": "용암 위 전장의 대폭발",
+  "altOparts": "세 가지 오파츠 중 하나를 고르는 화면",
+  "altEnemies": "적 무리 속 폭발",
+  "legal": "&copy; THECOVE. Published by RED BRICK HOUSE. All rights reserved.",
+  "ogImageAlt": "BADASSGARD official artwork",
+  "aGallery": "Gallery",
+  "aTrailer": "Official trailer",
   searchTitle: "배드애스가르드 BADASSGARD | 바이킹 로그라이트 슈터",
   searchDescription: "배드애스가르드는 북유럽 신화 속 바이킹이 샷건으로 싸우는 3인칭 로그라이트 액션 슈터입니다. 신들의 축복과 유물 오파츠를 조합해 매번 새로운 화력과 전투 스타일을 완성하세요.",
   "k1": "게임 흐름",
@@ -190,7 +274,98 @@
   "aClose": "닫기",
   "aPrev": "이전",
   "aNext": "다음"
- }
+ },
+ "ja": {
+  "galleryCaptions": [
+    "闇の中の一撃",
+    "ビフレストの食卓",
+    "幽霊の狼",
+    "溶岩の上で起こる爆発",
+    "祝福の祭壇",
+    "敵の群れと爆発",
+    "宝箱を発見",
+    "光線が降り注ぐ戦場",
+    "紫の森での戦闘"
+  ],
+  "searchTitle": "BADASSGARD | ヴァイキング・ローグライトシューター",
+  "searchDescription": "北欧神話の世界で、ショットガンを手に戦う三人称視点のローグライトシューター。神々の祝福とオーパーツを組み合わせ、挑戦するたびに新たなビルドを作り上げよう。",
+  "aMenu": "メニュー",
+  "aClose": "閉じる",
+  "aPrev": "前の画像",
+  "aNext": "次の画像",
+  "k1": "ゲームの流れ",
+  "k2": "神々の殿堂",
+  "k3": "宝物庫",
+  "k4": "協力プレイ",
+  "k5": "スキン",
+  "k6": "ヴァルハラ",
+  "k7": "ウィッシュリスト",
+  "k8": "神々の祝福を、その身に宿せ",
+  "k9": "Steamでウィッシュリストに追加",
+  "k10": "クローズドベータに応募",
+  "k11": "1回の挑戦の流れ",
+  "k12": "挑戦するたびに地形もアイテムも変化。<br>倒されても、クリアしても、ビルドはリセット。<br>次の挑戦では、また一から組み立てよう。",
+  "k13": "祝福を選ぶ",
+  "k14": "戦場に入る前に、今回の挑戦で使う祝福を選ぼう。<br>その後、どの祝福を強化するかでビルドが変わる。",
+  "k15": "オーパーツを集める",
+  "k16": "マップを探索し、隠されたオーパーツを手に入れよう。<br>出現する遺物は毎回異なる。手持ちの装備に合わせて組み合わせよう。",
+  "k17": "ショットガンのビルドを組む",
+  "k18": "祝福とオーパーツの組み合わせで、ショットガンの戦い方が変わる。",
+  "k19": "一瞬の油断が全滅を招く",
+  "k20": "気を抜けば、そこで挑戦は終わり。<br>協力プレイでは味方への誤射でもダメージが発生するため、特に注意しよう。",
+  "k21": "次の挑戦へ",
+  "k22": "挑戦が終われば、新たなマップで再出発。次はまったく違うビルドを試してみよう。",
+  "k23": "神々の殿堂",
+  "k24": "オーディン、トール、テュール、フレイヤ。それぞれの祝福は異なる力を持つ。<br>出現するオーパーツも毎回変わるため、その場で手に入れた祝福と遺物を使ってビルドを組み立てよう。",
+  "k26": "オーディン",
+  "k28": "トール",
+  "k30": "テュール",
+  "k32": "フレイヤ",
+  "k33": "強化した祝福に合うオーパーツを選べば、ショットガンの戦い方が大きく変わる。",
+  "k34": "オーパーツの宝物庫",
+  "k35": "マップの隅々にオーパーツが隠されている。出現するものは毎回違う。今回選んだ祝福と相性のよい遺物を集めよう。",
+  "k36": "協力プレイでの注意点",
+  "k37": "ソロでも、最大4人のオンライン協力プレイでも戦える。ただし、味方への誤射でもダメージが発生する。協力プレイでは、敵だけでなく仲間の銃口にも気を配ろう。",
+  "k38": "味方への誤射を軽く見ていると、敵より先にチームが倒されることもある。",
+  "k39": "2026年11月9日から23日までのクローズドベータでは、最大4人の協力プレイに対応。<br>テスト期間中は公開体験版の配信を一時停止し、再開日は後日お知らせします。",
+  "k40": "ヴァイキングを着飾ろう",
+  "k41": "鎧、兜、マントを着せ替えて、自分好みの姿に。",
+  "k42": "公式トレーラー",
+  "k43": "ヴァルハラへの門",
+  "k44": "クローズドベータの開催期間は2026年11月9日から23日まで。<br>参加応募とテストの詳細はDiscordでご確認ください。",
+  "k46": "Discordサーバーに参加",
+  "k47": "発売予定",
+  "k48": "2027年予定",
+  "k49": "プラットフォーム",
+  "k50": "Steam（Windows 10以降、64ビット）",
+  "k51": "プレイ人数",
+  "k52": "1人プレイ &middot; 最大4人のオンライン協力プレイ",
+  "k53": "操作",
+  "k54": "キーボード・マウス、フルコントローラーサポート（DualShock &middot; DualSense）",
+  "k55": "対応言語",
+  "k56": "韓国語、英語（音声対応）、中国語（簡体字・繁体字）、ドイツ語",
+  "k57": "最低動作環境",
+  "k58": "開発",
+  "k59": "ジャンル",
+  "k60": "三人称視点のローグライト・アクションシューター",
+  "aLanguage": "言語",
+  "presenter": "THECOVEがお届けする",
+  "routeLanding": "出撃",
+  "routeLoot": "探索",
+  "routeFire": "火力",
+  "routeFall": "全滅",
+  "routeAgain": "再挑戦",
+  "altWarband": "ショットガンと斧を持つ4人のヴァイキング",
+  "altAltar": "祝福の祭壇でオーディンの祝福を選ぶ画面",
+  "altChest": "ダンジョンで宝箱を見つけた場面",
+  "altExplosion": "溶岩の上の戦場で起こる大爆発",
+  "altOparts": "3つのオーパーツからひとつを選ぶ画面",
+  "altEnemies": "敵の群れの中で起こる爆発",
+  "legal": "&copy; THECOVE. パブリッシャー：RED BRICK HOUSE. 無断転載を禁じます。",
+  "ogImageAlt": "BADASSGARD 公式アートワーク",
+  "aGallery": "ギャラリー",
+  "aTrailer": "公式トレーラー"
+}
 };
   function apply(lang) {
     var t = T[lang]; if (!t) return;
@@ -200,6 +375,7 @@
       description: t.searchDescription,
       "og:title": t.searchTitle,
       "og:description": t.searchDescription,
+      "og:image:alt": t.ogImageAlt,
       "og:locale": {en:"en_US",ko:"ko_KR",zh:"zh_CN",ja:"ja_JP"}[lang]
     };
     Object.keys(searchMeta).forEach(function (key) {
@@ -213,7 +389,22 @@
     document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
       var k = el.getAttribute("data-i18n-aria"); if (t[k] !== undefined) el.setAttribute("aria-label", t[k]);
     });
-    document.querySelectorAll(".lang-btn").forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-lang") === lang); });
+    document.querySelectorAll("#grid a[data-cap]").forEach(function (el, i) {
+      el.dataset.cap = t.galleryCaptions[i];
+      el.setAttribute("aria-label", t.galleryCaptions[i]);
+    });
+    document.querySelectorAll("a[data-steam-locale]").forEach(function (el) {
+      var url = new URL(el.href);
+      url.searchParams.set("l", { ko: "koreana", en: "english", zh: "schinese", ja: "japanese" }[lang]);
+      el.href = url.href;
+    });
+    ["alt", "title"].forEach(function (attribute) {
+      document.querySelectorAll("[data-i18n-" + attribute + "]").forEach(function (el) {
+        var key = el.getAttribute("data-i18n-" + attribute);
+        if (t[key] !== undefined) el.setAttribute(attribute, t[key]);
+      });
+    });
+    document.querySelectorAll(".lang-btn").forEach(function (b) { var selected = b.getAttribute("data-lang") === lang; b.classList.toggle("active", selected); b.setAttribute("aria-pressed", String(selected)); });
     try { localStorage.setItem("badassgard_lang", lang); } catch (e) {}
   }
   window.setLang = apply;

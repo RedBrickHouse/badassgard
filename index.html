@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://badassgard.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=Grenze+Gotisch:wght@800;900&family=Black+Han+Sans&family=Cinzel:wght@700;800&family=Uncial+Antiqua&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&family=Grenze+Gotisch:wght@800;900&family=Black+Han+Sans&family=Cinzel:wght@700;800&family=Uncial+Antiqua&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;600;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <meta property="og:site_name" content="BADASSGARD">
 <meta property="og:locale" content="en_US">
@@ -126,8 +126,8 @@
   <button class="burger" type="button" aria-label="Menu" data-i18n-aria="aMenu" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav class="menu" id="menu">
     <a href="#route" data-i18n="k1">Game Flow</a><a href="#temple" data-i18n="k2">Hall of Gods</a><a href="#vault" data-i18n="k3">Vault</a><a href="#court" data-i18n="k4">Co-op</a><a href="#forge" data-i18n="k5">Skins</a><a href="#gate" data-i18n="k6">Valhalla</a>
-    <span class="lang-switch" role="group" aria-label="Language"><button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button><button type="button" class="lang-btn" data-lang="zh" onclick="setLang('zh')">CN</button><button type="button" class="lang-btn" data-lang="ko" onclick="setLang('ko')">KO</button></span>
-    <a class="btn btn-gold" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k7">Wishlist</span></a>
+    <span class="lang-switch" role="group" aria-label="Language" data-i18n-aria="aLanguage"><button type="button" class="lang-btn" data-lang="en" onclick="setLang('en')">EN</button><button type="button" class="lang-btn" data-lang="zh" onclick="setLang('zh')">CN</button><button type="button" class="lang-btn" data-lang="ko" onclick="setLang('ko')">KO</button><button type="button" class="lang-btn" data-lang="ja" onclick="setLang('ja')">日本語</button></span>
+    <a class="btn btn-gold" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener" data-steam-locale><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k7">Wishlist</span></a>
   </nav>
 </header>
 
@@ -146,11 +146,11 @@
     <svg class="gun g2" viewBox="0 0 420 110"><use href="#shotgun"/></svg>
   </div>
   <div class="plate">
-    <span class="plate-top">THECOVE PRESENTS</span>
+    <span class="plate-top" data-i18n="presenter">THECOVE PRESENTS</span>
     <h1 class="title"><img src="img/badassgard-logo.png" alt="BADASSGARD" width="1600" height="321" fetchpriority="high"></h1>
     <p class="tag" data-i18n="k8">Arm yourself with the blessings of the gods</p>
     <div class="cta">
-      <a class="btn btn-gold big" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k9">Wishlist on Steam</span></a>
+      <a class="btn btn-gold big" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener" data-steam-locale><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k9">Wishlist on Steam</span></a>
       <a class="btn btn-iron big" href="https://discord.gg/xqB3WnmH76" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-discord"/></svg><span data-i18n="k10" data-nosnippet>Apply for the closed beta</span></a>
     </div>
   </div>
@@ -160,7 +160,7 @@
     </div>
     <picture class="warband">
       <source srcset="img/warband.webp" type="image/webp">
-      <img src="img/warband.png" alt="샷건과 도끼를 든 바이킹 네 명" width="1320" height="620" fetchpriority="high">
+      <img src="img/warband.png" alt="샷건과 도끼를 든 바이킹 네 명" data-i18n-alt="altWarband" width="1320" height="620" fetchpriority="high">
     </picture>
   </div>
   <span class="flash" aria-hidden="true"></span>
@@ -177,11 +177,11 @@
       <path class="rope-fg" id="ropeFg" d="M220 330 C220 480 780 480 780 640 S220 800 220 960 S780 1120 780 1280 S500 1600 500 1800"/>
     </svg>
     <ol class="waypoints">
-      <li class="wp wp-1"><div class="win round"><img src="img/altar-800.jpg" alt="축복의 제단에서 오딘의 축복을 고르는 화면" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl">LANDING</span><h3 data-i18n="k13">Choose a blessing</h3><p data-i18n="k14">Before you enter the battlefield, pick this run's blessing.<br>Which blessings you level from there decides your build.</p></div></li>
-      <li class="wp wp-2"><div class="win sail"><img src="img/chest-800.jpg" alt="던전에서 보물 상자를 발견한 장면" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl">LOOT</span><h3 data-i18n="k15">Farm Oparts</h3><p data-i18n="k16">Search the map and grab the hidden Oparts.<br>The artifacts differ every run, so combine what you have.</p></div></li>
-      <li class="wp wp-3"><div class="win round"><video autoplay muted loop playsinline preload="metadata" poster="media/Upgrade.jpg"><source src="media/Upgrade.webm" type="video/webm"><source src="media/Upgrade.mp4" type="video/mp4"></video></div><div class="wp-text"><span class="lbl">FIRE</span><h3 data-i18n="k17">Tune your shotgun build</h3><p data-i18n="k18">How you combine blessings and Oparts changes how your shotgun plays.</p></div></li>
-      <li class="wp wp-4"><div class="win sail"><img src="img/p03-800.jpg" alt="용암 위 전장의 대폭발" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl">FALL</span><h3 data-i18n="k19">One slip and you're wiped</h3><p data-i18n="k20">Let your guard down and the run ends right there.<br>In co-op, friendly fire hurts too, so be extra careful.</p></div></li>
-      <li class="wp wp-5"><div class="win round"><video autoplay muted loop playsinline preload="metadata" poster="media/Combat_04.jpg"><source src="media/Combat_04.webm" type="video/webm"><source src="media/Combat_04.mp4" type="video/mp4"></video></div><div class="wp-text"><span class="lbl">RAID AGAIN</span><h3 data-i18n="k21">On to the next run</h3><p data-i18n="k22">When a run ends, you start again on a new map. Next time, try a completely different build.</p></div></li>
+      <li class="wp wp-1"><div class="win round"><img src="img/altar-800.jpg" alt="축복의 제단에서 오딘의 축복을 고르는 화면" data-i18n-alt="altAltar" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl" data-i18n="routeLanding">LANDING</span><h3 data-i18n="k13">Choose a blessing</h3><p data-i18n="k14">Before you enter the battlefield, pick this run's blessing.<br>Which blessings you level from there decides your build.</p></div></li>
+      <li class="wp wp-2"><div class="win sail"><img src="img/chest-800.jpg" alt="던전에서 보물 상자를 발견한 장면" data-i18n-alt="altChest" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl" data-i18n="routeLoot">LOOT</span><h3 data-i18n="k15">Farm Oparts</h3><p data-i18n="k16">Search the map and grab the hidden Oparts.<br>The artifacts differ every run, so combine what you have.</p></div></li>
+      <li class="wp wp-3"><div class="win round"><video autoplay muted loop playsinline preload="metadata" poster="media/Upgrade.jpg"><source src="media/Upgrade.webm" type="video/webm"><source src="media/Upgrade.mp4" type="video/mp4"></video></div><div class="wp-text"><span class="lbl" data-i18n="routeFire">FIRE</span><h3 data-i18n="k17">Tune your shotgun build</h3><p data-i18n="k18">How you combine blessings and Oparts changes how your shotgun plays.</p></div></li>
+      <li class="wp wp-4"><div class="win sail"><img src="img/p03-800.jpg" alt="용암 위 전장의 대폭발" data-i18n-alt="altExplosion" width="800" height="450" loading="lazy"></div><div class="wp-text"><span class="lbl" data-i18n="routeFall">FALL</span><h3 data-i18n="k19">One slip and you're wiped</h3><p data-i18n="k20">Let your guard down and the run ends right there.<br>In co-op, friendly fire hurts too, so be extra careful.</p></div></li>
+      <li class="wp wp-5"><div class="win round"><video autoplay muted loop playsinline preload="metadata" poster="media/Combat_04.jpg"><source src="media/Combat_04.webm" type="video/webm"><source src="media/Combat_04.mp4" type="video/mp4"></video></div><div class="wp-text"><span class="lbl" data-i18n="routeAgain">RAID AGAIN</span><h3 data-i18n="k21">On to the next run</h3><p data-i18n="k22">When a run ends, you start again on a new map. Next time, try a completely different build.</p></div></li>
     </ol>
   </div>
 </section>
@@ -210,7 +210,7 @@
     <div class="vault-door">
       <svg class="chains c1" aria-hidden="true"><rect width="100%" height="100%" fill="url(#chain)"/></svg>
       <svg class="chains c2" aria-hidden="true"><rect width="100%" height="100%" fill="url(#chain)"/></svg>
-      <div class="door"><img src="img/items-1600.jpg" alt="세 가지 오파츠 중 하나를 고르는 화면" width="1600" height="900" loading="lazy"></div>
+      <div class="door"><img src="img/items-1600.jpg" alt="세 가지 오파츠 중 하나를 고르는 화면" data-i18n-alt="altOparts" width="1600" height="900" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -221,7 +221,7 @@
   <div class="wrap court-in">
     <header class="sec-head light"><span class="roman">IV</span><h2 data-i18n="k36">Co-op warnings</h2></header>
     <div class="court-band">
-      <img src="img/p02-1600.jpg" alt="적 무리 속 폭발" width="1600" height="900" loading="lazy">
+      <img src="img/p02-1600.jpg" alt="적 무리 속 폭발" data-i18n-alt="altEnemies" width="1600" height="900" loading="lazy">
       <div class="court-clip"><video autoplay muted loop playsinline preload="metadata" poster="media/Combat_02.jpg"><source src="media/Combat_02.webm" type="video/webm"><source src="media/Combat_02.mp4" type="video/mp4"></video></div>
     </div>
     <div class="court-text">
@@ -237,19 +237,19 @@
     <header class="sec-head"><span class="roman">V</span><h2 data-i18n="k40">Dress your Viking</h2><p data-i18n="k41">Swap armor, helmets, and cloaks to look the way you want.</p></header>
     <div class="rack" id="grid">
       <div class="mount plate-w mount-video"><video autoplay muted loop playsinline preload="metadata" poster="media/Cabinet.jpg"><source src="media/Cabinet.webm" type="video/webm"><source src="media/Cabinet.mp4" type="video/mp4"></video></div>
-      <a class="mount round" href="img/p04-1600.jpg" data-cap="어둠 속의 일격"><img src="img/p04-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount plate-w" href="img/bifrost-1600.jpg" data-cap="비프로스트의 식탁"><img src="img/bifrost-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount round" href="img/p05-1600.jpg" data-cap="유령 늑대"><img src="img/p05-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount plate-w" href="img/p03-1600.jpg" data-cap="용암 위의 폭발"><img src="img/p03-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount round" href="img/altar-1600.jpg" data-cap="축복의 제단"><img src="img/altar-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount plate-w" href="img/p02-1600.jpg" data-cap="적 무리와 폭발"><img src="img/p02-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount round" href="img/chest-1600.jpg" data-cap="보물 상자 발견"><img src="img/chest-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount plate-w" href="img/p06-1600.jpg" data-cap="광선이 쏟아지는 전장"><img src="img/p06-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
-      <a class="mount round" href="img/p01-1600.jpg" data-cap="보랏빛 숲의 전투"><img src="img/p01-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount round" href="img/p04-1600.jpg" data-cap="어둠 속의 일격" aria-label="어둠 속의 일격"><img src="img/p04-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount plate-w" href="img/bifrost-1600.jpg" data-cap="비프로스트의 식탁" aria-label="비프로스트의 식탁"><img src="img/bifrost-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount round" href="img/p05-1600.jpg" data-cap="유령 늑대" aria-label="유령 늑대"><img src="img/p05-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount plate-w" href="img/p03-1600.jpg" data-cap="용암 위의 폭발" aria-label="용암 위의 폭발"><img src="img/p03-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount round" href="img/altar-1600.jpg" data-cap="축복의 제단" aria-label="축복의 제단"><img src="img/altar-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount plate-w" href="img/p02-1600.jpg" data-cap="적 무리와 폭발" aria-label="적 무리와 폭발"><img src="img/p02-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount round" href="img/chest-1600.jpg" data-cap="보물 상자 발견" aria-label="보물 상자 발견"><img src="img/chest-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount plate-w" href="img/p06-1600.jpg" data-cap="광선이 쏟아지는 전장" aria-label="광선이 쏟아지는 전장"><img src="img/p06-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <a class="mount round" href="img/p01-1600.jpg" data-cap="보랏빛 숲의 전투" aria-label="보랏빛 숲의 전투"><img src="img/p01-800.jpg" alt="" width="800" height="450" loading="lazy"></a>
     </div>
     <div class="trailer">
       <header class="sec-head"><span class="roman">&nbsp;</span><h2 data-i18n="k42">Official trailer</h2></header>
-      <div class="trailer-frame"><video controls preload="none" playsinline poster="media/trailer-poster.jpg"><source src="media/badassgard-trailer-720.webm" type="video/webm"><source src="media/badassgard-trailer-720.mp4" type="video/mp4"></video></div>
+      <div class="trailer-frame"><video aria-label="Official trailer" data-i18n-aria="aTrailer" controls preload="none" playsinline poster="media/trailer-poster.jpg"><source src="media/badassgard-trailer-720.webm" type="video/webm"><source src="media/badassgard-trailer-720.mp4" type="video/mp4"></video></div>
     </div>
   </div>
 </section>
@@ -263,7 +263,7 @@
       <p class="gate-year"><b>2027</b></p>
       <p><span data-nosnippet data-i18n="k44">The closed beta runs November 9 to 23, 2026.<br>Join Discord to apply and find the test details!</span></p>
       <div class="cta">
-        <a class="btn btn-gold big" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k9">Wishlist on Steam</span></a>
+        <a class="btn btn-gold big" href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener" data-steam-locale><svg class="ic"><use href="#ic-steam"/></svg><span data-i18n="k9">Wishlist on Steam</span></a>
         <a class="btn btn-iron big" href="https://discord.gg/xqB3WnmH76" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-discord"/></svg><span data-i18n="k46">Join the Discord server</span></a>
       </div>
       <div class="social">
@@ -291,24 +291,24 @@
   <div class="wrap foot-in">
     <div class="foot-cis"><a href="https://redbrickhouse.gg/" target="_blank" rel="noopener"><img class="p-logo" src="img/rbh-logo.svg" alt="RED BRICK HOUSE" width="228" height="66"></a><span class="p-sep" aria-hidden="true"></span><img class="p-dev-logo" src="img/thecove-logo.png" alt="THECOVE"></div>
     <nav class="foot-links">
-      <a href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener">Steam</a>
+      <a href="https://store.steampowered.com/app/3415350/" target="_blank" rel="noopener" data-steam-locale>Steam</a>
       <a href="https://discord.gg/xqB3WnmH76" target="_blank" rel="noopener">Discord</a>
       <a href="https://x.com/BadassgardGame" target="_blank" rel="noopener">X</a>
       <a href="https://www.instagram.com/badassgardgame/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@badassgard" target="_blank" rel="noopener">TikTok</a>
     </nav>
-    <p class="legal">&copy; THECOVE. Published by RED BRICK HOUSE. All rights reserved.</p>
+    <p class="legal" data-i18n="legal">&copy; THECOVE. Published by RED BRICK HOUSE. All rights reserved.</p>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" hidden>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery" data-i18n-aria="aGallery" hidden>
   <button class="lb-close" type="button" aria-label="Close" data-i18n-aria="aClose">&times;</button>
   <button class="lb-prev" type="button" aria-label="Previous" data-i18n-aria="aPrev">&#8249;</button>
   <figure><img alt=""><figcaption></figcaption></figure>
   <button class="lb-next" type="button" aria-label="Next" data-i18n-aria="aNext">&#8250;</button>
 </div>
 
-<script src="i18n.js?v=20261214-search"></script>
-<script src="script.js"></script>
+<script src="i18n.js?v=20261216-ja"></script>
+<script src="script.js?v=20261216-ja"></script>
 </body>
 </html>

@@ -20,15 +20,25 @@
 })();
 (function(){
   var lb=document.getElementById('lightbox'), img=lb.querySelector('img'), cap=lb.querySelector('figcaption');
-  var items=[].slice.call(document.querySelectorAll('#grid a')), idx=0;
-  function show(i){idx=(i+items.length)%items.length; img.src=items[idx].getAttribute('href'); img.alt=items[idx].dataset.cap||''; cap.textContent=(idx+1)+' / '+items.length+'  '+(items[idx].dataset.cap||''); lb.hidden=false; document.body.style.overflow='hidden';}
-  function hide(){lb.hidden=true; document.body.style.overflow='';}
+  var items=[].slice.call(document.querySelectorAll('#grid a')), idx=0, returnFocus=null;
+  function show(i){var opening=lb.hidden; if(opening)returnFocus=document.activeElement; idx=(i+items.length)%items.length; img.src=items[idx].getAttribute('href'); img.alt=items[idx].dataset.cap||''; cap.textContent=(idx+1)+' / '+items.length+'  '+(items[idx].dataset.cap||''); lb.hidden=false; document.body.style.overflow='hidden'; if(opening)lb.querySelector('.lb-close').focus({preventScroll:true});}
+  function hide(){lb.hidden=true; document.body.style.overflow=''; if(returnFocus)returnFocus.focus({preventScroll:true});}
   items.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i);});});
   lb.querySelector('.lb-close').addEventListener('click',hide);
   lb.querySelector('.lb-prev').addEventListener('click',function(){show(idx-1)});
   lb.querySelector('.lb-next').addEventListener('click',function(){show(idx+1)});
   lb.addEventListener('click',function(e){if(e.target===lb)hide();});
-  addEventListener('keydown',function(e){if(lb.hidden)return; if(e.key==='Escape')hide(); if(e.key==='ArrowLeft')show(idx-1); if(e.key==='ArrowRight')show(idx+1);});
+  addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape'){e.preventDefault();hide();}
+    if(e.key==='ArrowLeft'){e.preventDefault();show(idx-1);}
+    if(e.key==='ArrowRight'){e.preventDefault();show(idx+1);}
+    if(e.key==='Tab'){
+      var buttons=lb.querySelectorAll('button'), first=buttons[0], last=buttons[buttons.length-1];
+      if(e.shiftKey && (document.activeElement===first || !lb.contains(document.activeElement))){e.preventDefault();last.focus();}
+      else if(!e.shiftKey && (document.activeElement===last || !lb.contains(document.activeElement))){e.preventDefault();first.focus();}
+    }
+  });
 })();
 (function(){
   var vids=document.querySelectorAll('video[autoplay]'); if(!vids.length) return;
