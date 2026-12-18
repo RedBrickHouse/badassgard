@@ -46,7 +46,7 @@
   "k7": "Wishlist",
   "k8": "Arm yourself with the blessings of the gods",
   "k9": "Wishlist on Steam",
-  "k10": "Apply for the closed beta",
+  "k10": "Steam demo details",
   "k11": "How a run goes",
   "k12": "The terrain and items change every run.<br>Die or clear the run, and your build is gone.<br>Next run, you start building from scratch.",
   "k13": "Choose a blessing",
@@ -71,12 +71,12 @@
   "k36": "Co-op warnings",
   "k37": "Play solo or fight together online with up to four players. Friendly fire deals damage, though, so in co-op watch your teammates' muzzles as closely as the enemy.",
   "k38": "Ignore friendly fire and your own team may fall before the enemy does.",
-  "k39": "The closed beta runs November 9 to 23, 2026 and supports co-op for up to four players.<br>The public demo is paused during the test. Its return date will be announced later.",
+  "k39": "The CBT ended on November 23, 2026.<br>The full game supports up to four players; the demo announced for December 21 is single-player.",
   "k40": "Dress your Viking",
   "k41": "Swap armor, helmets, and cloaks to look the way you want.",
   "k42": "Official trailer",
   "k43": "The gate to Valhalla",
-  "k44": "The closed beta runs November 9 to 23, 2026.<br>Join Discord to apply and find the test details!",
+  "k44": "<a href=\"https://store.steampowered.com/news/app/3415350/view/692028372031636438?l=english\" target=\"_blank\" rel=\"noopener\">Single-player demo reopening announced for December 21, 2026.</a><br><a href=\"https://store.steampowered.com/news/app/3415350/view/394791526213877773?l=english\" target=\"_blank\" rel=\"noopener\">The December 17 v0.4.0 notes cover Save and Quit, combat and performance improvements.</a>",
   "k46": "Join the Discord server",
   "k47": "Release",
   "k48": "2027 (planned)",
@@ -87,7 +87,7 @@
   "k53": "Controls",
   "k54": "Keyboard &amp; mouse, full controller support (DualShock &middot; DualSense)",
   "k55": "Languages",
-  "k56": "Korean, English (voice), Simplified &amp; Traditional Chinese, German",
+  "k56": "Korean, English, Simplified &amp; Traditional Chinese, German, Spanish (Spain)",
   "k57": "Min spec",
   "k58": "Developer",
   "k59": "Genre",
@@ -137,7 +137,7 @@
   "k7": "愿望单",
   "k8": "以众神的祝福武装自己",
   "k9": "加入 Steam 愿望单",
-  "k10": "申请封闭 Beta 测试",
+  "k10": "Steam 试玩版信息",
   "k11": "一局的流程",
   "k12": "每一局的地形和道具都不一样。<br>死亡或通关后，Build 就会消失，<br>下一局要从头重新搭配。",
   "k13": "选择祝福",
@@ -162,12 +162,12 @@
   "k36": "组队注意事项",
   "k37": "可以单人游玩，也可以最多 4 人在线并肩作战。不过队友误伤同样会造成伤害，联机时除了敌人，也要提防队友的枪口。",
   "k38": "不注意队友误伤的话，我方可能比敌人先倒下。",
-  "k39": "2026 年 11 月 9 日至 23 日的封闭 Beta 测试支持最多 4 人协作。<br>公开 Demo 在测试期间暂停开放，恢复日期将另行公布。",
+  "k39": "CBT已于2026年11月23日结束。<br>本篇支持最多4人合作，公告于12月21日重新开放的试玩版为单人模式。",
   "k40": "装扮你的维京",
   "k41": "更换盔甲、头盔和披风，打造你想要的样子。",
   "k42": "官方预告片",
   "k43": "通往瓦尔哈拉之门",
-  "k44": "封闭 Beta 测试时间为 2026 年 11 月 9 日至 23 日。<br>请加入 Discord 申请参与并查看测试详情！",
+  "k44": "<a href=\"https://store.steampowered.com/news/app/3415350/view/692028372031636438?l=schinese\" target=\"_blank\" rel=\"noopener\">单人试玩版公告于2026年12月21日重新开放。</a><br><a href=\"https://store.steampowered.com/news/app/3415350/view/394791526213877773?l=schinese\" target=\"_blank\" rel=\"noopener\">12月17日v0.4.0补丁说明介绍了保存退出、战斗与性能改进。</a>",
   "k46": "加入 Discord 服务器",
   "k47": "发售",
   "k48": "预计 2027 年",
@@ -178,7 +178,7 @@
   "k53": "操作",
   "k54": "键鼠，完整支持手柄（DualShock &middot; DualSense）",
   "k55": "语言",
-  "k56": "韩语、英语（配音）、简体及繁体中文、德语",
+  "k56": "韩语、英语、简体及繁体中文、德语、西班牙语（西班牙）",
   "k57": "最低配置",
   "k58": "开发",
   "k59": "类型",
@@ -224,7 +224,7 @@
   "k7": "찜하기",
   "k8": "신들의 축복으로 무장하라",
   "k9": "Steam에서 찜하기",
-  "k10": "클로즈드 베타 신청하기",
+  "k10": "Steam 데모 정보",
   "k11": "한 판의 흐름",
   "k12": "매번 지형과 아이템이 달라집니다.<br>죽거나 클리어하면 빌드는 사라지고,<br>다음 판에서는 다시 처음부터 맞춰야 합니다.",
   "k13": "축복 고르기",
@@ -249,12 +249,12 @@
   "k36": "팀 게임 주의사항",
   "k37": "혼자 플레이하거나 최대 4명이 온라인으로 함께 싸울 수 있습니다. 다만 아군 사격도 피해를 주니, 협동할 때는 적만큼 팀원의 총구도 조심하세요.",
   "k38": "아군 사격을 조심하지 않으면 적보다 우리 팀이 먼저 무너질 수 있습니다.",
-  "k39": "클로즈드 베타(2026.11.9~11.23)에서 최대 4인 협동 플레이를 지원합니다.<br>공개 데모는 베타 기간 동안 일시 중단되며, 재개일은 추후 공지됩니다.",
+  "k39": "CBT는 2026년 11월 23일 종료됐습니다.<br>본편은 최대 4인 협동, 12월 21일 재개 공지된 데모는 1인용입니다.",
   "k40": "바이킹 꾸미기",
   "k41": "갑옷, 투구, 망토를 바꿔 입혀 원하는 모습으로 꾸밀 수 있습니다.",
   "k42": "오피셜 트레일러",
   "k43": "발할라로 향하는 문",
-  "k44": "클로즈드 베타는 2026년 11월 9일부터 23일까지 진행됩니다.<br>참여 신청과 테스트 안내는 Discord에서 확인하세요!",
+  "k44": "<a href=\"https://store.steampowered.com/news/app/3415350/view/692028372031636438?l=koreana\" target=\"_blank\" rel=\"noopener\">2026년 12월 21일 싱글플레이 데모 재개 공지.</a><br><a href=\"https://store.steampowered.com/news/app/3415350/view/394791526213877773?l=koreana\" target=\"_blank\" rel=\"noopener\">12월 17일 v0.4.0 패치에서는 저장 후 종료, 전투·성능 개선을 안내했습니다.</a>",
   "k46": "Discord 서버 참여하기",
   "k47": "출시",
   "k48": "2027년 예정",
@@ -265,7 +265,7 @@
   "k53": "조작",
   "k54": "키보드·마우스, 컨트롤러 완벽 지원 (DualShock &middot; DualSense)",
   "k55": "언어",
-  "k56": "한국어, 영어(음성 지원), 중국어 간체·번체, 독일어",
+  "k56": "한국어, 영어, 중국어 간체·번체, 독일어, 스페인어(스페인)",
   "k57": "최소 사양",
   "k58": "개발",
   "k59": "장르",
@@ -302,7 +302,7 @@
   "k7": "ウィッシュリスト",
   "k8": "神々の祝福を、その身に宿せ",
   "k9": "Steamでウィッシュリストに追加",
-  "k10": "クローズドベータに応募",
+  "k10": "Steam体験版の情報",
   "k11": "1回の挑戦の流れ",
   "k12": "挑戦するたびに地形もアイテムも変化。<br>倒されても、クリアしても、ビルドはリセット。<br>次の挑戦では、また一から組み立てよう。",
   "k13": "祝福を選ぶ",
@@ -327,12 +327,12 @@
   "k36": "協力プレイでの注意点",
   "k37": "ソロでも、最大4人のオンライン協力プレイでも戦える。ただし、味方への誤射でもダメージが発生する。協力プレイでは、敵だけでなく仲間の銃口にも気を配ろう。",
   "k38": "味方への誤射を軽く見ていると、敵より先にチームが倒されることもある。",
-  "k39": "2026年11月9日から23日までのクローズドベータでは、最大4人の協力プレイに対応。<br>テスト期間中は公開体験版の配信を一時停止し、再開日は後日お知らせします。",
+  "k39": "CBTは2026年11月23日に終了しました。<br>本編は最大4人協力プレイに対応。12月21日再開と告知された体験版は1人用です。",
   "k40": "ヴァイキングを着飾ろう",
   "k41": "鎧、兜、マントを着せ替えて、自分好みの姿に。",
   "k42": "公式トレーラー",
   "k43": "ヴァルハラへの門",
-  "k44": "クローズドベータの開催期間は2026年11月9日から23日まで。<br>参加応募とテストの詳細はDiscordでご確認ください。",
+  "k44": "<a href=\"https://store.steampowered.com/news/app/3415350/view/692028372031636438?l=japanese\" target=\"_blank\" rel=\"noopener\">シングルプレイ体験版は2026年12月21日再開と告知されています。</a><br><a href=\"https://store.steampowered.com/news/app/3415350/view/394791526213877773?l=japanese\" target=\"_blank\" rel=\"noopener\">12月17日のv0.4.0パッチノートでは、中断セーブや戦闘・動作の改善を紹介しています。</a>",
   "k46": "Discordサーバーに参加",
   "k47": "発売予定",
   "k48": "2027年予定",
@@ -343,7 +343,7 @@
   "k53": "操作",
   "k54": "キーボード・マウス、フルコントローラーサポート（DualShock &middot; DualSense）",
   "k55": "対応言語",
-  "k56": "韓国語、英語（音声対応）、中国語（簡体字・繁体字）、ドイツ語",
+  "k56": "韓国語、英語、簡体字・繁体字中国語、ドイツ語、スペイン語（スペイン）",
   "k57": "最低動作環境",
   "k58": "開発",
   "k59": "ジャンル",
@@ -370,8 +370,12 @@
   function apply(lang) {
     var t = T[lang]; if (!t) return;
     document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
-    document.querySelectorAll('a[href="https://redbrickhouse.gg/"], a[href="https://redbrickhouse.gg/ja/"]').forEach(function (link) {
-      link.href = lang === "ja" ? "https://redbrickhouse.gg/ja/" : "https://redbrickhouse.gg/";
+    document.querySelectorAll('a[href^="https://redbrickhouse.gg/"]').forEach(function (link) {
+      var url = new URL(link.href);
+      url.pathname = {ko:"/",en:"/en/",zh:"/zh/",ja:"/ja/"}[lang];
+      if (lang === "ko") url.searchParams.set("lang", "ko");
+      else url.searchParams.delete("lang");
+      link.href = url.href;
     });
     document.title = t.searchTitle;
     var searchMeta = {
@@ -410,11 +414,18 @@
     document.querySelectorAll(".lang-btn").forEach(function (b) { var selected = b.getAttribute("data-lang") === lang; b.classList.toggle("active", selected); b.setAttribute("aria-pressed", String(selected)); });
     try { localStorage.setItem("badassgard_lang", lang); } catch (e) {}
   }
-  window.setLang = apply;
+  window.setLang = function (lang) {
+    if (LANGS.indexOf(lang) < 0) return;
+    apply(lang);
+    var url = new URL(location.href);
+    url.searchParams.set("lang", lang);
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
+  };
   function initial() {
     try { var q = new URLSearchParams(location.search).get("lang"); if (q && LANGS.indexOf(q) >= 0) return q; } catch (e) {}
     var l = null; try { l = localStorage.getItem("badassgard_lang"); } catch (e) {}
     if (l && LANGS.indexOf(l) >= 0) return l;
+    if (/^ja(?:-|$)/i.test(navigator.language || "")) return "ja";
     return "en";
   }
   if (document.readyState !== "loading") apply(initial());
