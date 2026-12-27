@@ -32,7 +32,7 @@
   "aGallery": "Gallery",
   "aTrailer": "Official trailer",
   searchTitle: "BADASSGARD | Official Website",
-  searchDescription: "Wield a shotgun in a third-person roguelite shooter set in Norse mythology. Combine divine blessings and Oparts to forge a new build for every run.",
+  searchDescription: "In this third-person roguelite shooter, Vikings combine blessings from the Norse gods with artifacts called Oparts to shape their shotgun builds.",
   "aMenu": "Menu",
   "aClose": "Close",
   "aPrev": "Previous",
@@ -123,7 +123,7 @@
   "aGallery": "Gallery",
   "aTrailer": "Official trailer",
   searchTitle: "BADASSGARD | 官方网站",
-  searchDescription: "在北欧神话世界中，化身手持霰弹枪的维京战士，体验第三人称 Roguelite 动作射击。组合诸神祝福与遗物 Oparts，每一局都打造不同的火力与战斗风格。",
+  searchDescription: "在这款以北欧神话为背景的第三人称 Roguelite 射击游戏中，玩家扮演手持霰弹枪的维京战士。诸神的祝福与遗物“欧帕兹”的不同组合会改变霰弹枪的用法。",
   "aMenu": "菜单",
   "aClose": "关闭",
   "aPrev": "上一张",
@@ -214,7 +214,7 @@
   "aGallery": "Gallery",
   "aTrailer": "Official trailer",
   searchTitle: "배드애스가르드 | BADASSGARD 공식 홈페이지",
-  searchDescription: "배드애스가르드는 북유럽 신화 속 바이킹이 샷건으로 싸우는 3인칭 로그라이트 액션 슈터입니다. 신들의 축복과 유물 오파츠를 조합해 매번 새로운 화력과 전투 스타일을 완성하세요.",
+  searchDescription: "북유럽 신화 속 바이킹이 샷건으로 싸우는 3인칭 로그라이트 슈터입니다. 신들의 축복과 유물 ‘오파츠’의 조합에 따라 샷건 운용법이 달라집니다.",
   "k1": "게임 흐름",
   "k2": "신들의 전당",
   "k3": "보물창고",
@@ -288,7 +288,7 @@
     "紫の森での戦闘"
   ],
   "searchTitle": "BADASSGARD | 公式サイト",
-  "searchDescription": "北欧神話の世界で、ショットガンを手に戦う三人称視点のローグライトシューター。神々の祝福とオーパーツを組み合わせ、挑戦するたびに新たなビルドを作り上げよう。",
+  "searchDescription": "北欧神話の世界でヴァイキングがショットガンを手に戦う三人称視点のローグライトシューター。神々の祝福と遺物「オーパーツ」の組み合わせで、ショットガンの使い方が変わります。",
   "aMenu": "メニュー",
   "aClose": "閉じる",
   "aPrev": "前の画像",
@@ -373,22 +373,8 @@
     document.querySelectorAll('a[href^="https://redbrickhouse.gg/"]').forEach(function (link) {
       var url = new URL(link.href);
       url.pathname = {ko:"/",en:"/en/",zh:"/zh/",ja:"/ja/"}[lang];
-      if (lang === "ko") url.searchParams.set("lang", "ko");
-      else url.searchParams.delete("lang");
+      url.searchParams.delete("lang");
       link.href = url.href;
-    });
-    document.title = t.searchTitle;
-    var searchMeta = {
-      description: t.searchDescription,
-      "og:title": t.searchTitle,
-      "og:description": t.searchDescription,
-      "og:image:alt": t.ogImageAlt,
-      "og:locale": {en:"en_US",ko:"ko_KR",zh:"zh_CN",ja:"ja_JP"}[lang]
-    };
-    Object.keys(searchMeta).forEach(function (key) {
-      var attribute = key === "description" ? "name" : "property";
-      var tag = document.querySelector('meta[' + attribute + '="' + key + '"]');
-      if (tag) tag.content = searchMeta[key];
     });
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n"); if (t[k] !== undefined) el.innerHTML = t[k];
@@ -411,23 +397,34 @@
         if (t[key] !== undefined) el.setAttribute(attribute, t[key]);
       });
     });
-    document.querySelectorAll(".lang-btn").forEach(function (b) { var selected = b.getAttribute("data-lang") === lang; b.classList.toggle("active", selected); b.setAttribute("aria-pressed", String(selected)); });
+    document.querySelectorAll(".lang-btn").forEach(function (b) { var selected = b.getAttribute("data-lang") === lang; b.classList.toggle("active", selected); b.setAttribute("aria-current", selected ? "page" : "false"); });
     try { localStorage.setItem("badassgard_lang", lang); } catch (e) {}
   }
-  window.setLang = function (lang) {
-    if (LANGS.indexOf(lang) < 0) return;
-    apply(lang);
+  // Each published language has its own HTML, including the default at /.
+  function languageURL(lang) {
+    var locale = lang === "zh" ? "zh-Hans" : lang;
+    var alternate = document.querySelector('link[hreflang="' + locale + '"]');
     var url = new URL(location.href);
-    url.searchParams.set("lang", lang);
-    history.replaceState(null, "", url.pathname + url.search + url.hash);
-  };
-  function initial() {
-    try { var q = new URLSearchParams(location.search).get("lang"); if (q && LANGS.indexOf(q) >= 0) return q; } catch (e) {}
-    var l = null; try { l = localStorage.getItem("badassgard_lang"); } catch (e) {}
-    if (l && LANGS.indexOf(l) >= 0) return l;
-    if (/^ja(?:-|$)/i.test(navigator.language || "")) return "ja";
-    return "en";
+    url.pathname = new URL(alternate.href).pathname;
+    url.searchParams.delete("lang");
+    return url;
   }
-  if (document.readyState !== "loading") apply(initial());
-  else document.addEventListener("DOMContentLoaded", function () { apply(initial()); });
+  function languageLinks() {
+    document.querySelectorAll("a.lang-btn").forEach(function (a) {
+      a.href = languageURL(a.dataset.lang).href;
+    });
+  }
+  function initial() {
+    // Accept old shared ?lang= links without changing this document's canonical.
+    var requested = new URLSearchParams(location.search).get("lang");
+    if (LANGS.indexOf(requested) >= 0) {
+      location.replace(languageURL(requested).href);
+      return;
+    }
+    apply(document.documentElement.lang.split("-")[0]);
+    languageLinks();
+    window.addEventListener("hashchange", languageLinks);
+  }
+  if (document.readyState !== "loading") initial();
+  else document.addEventListener("DOMContentLoaded", initial);
 })();
